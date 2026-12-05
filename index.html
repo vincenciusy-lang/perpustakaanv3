@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Yosua Vincencius | Web Developer &amp; Designer</title>
+    <meta
+      name="description"
+      content="Portofolio Yosua Vincencius, web developer dan designer. Lihat project, produk digital (source code, hosting, template, e-book), lalu hubungi untuk bekerja sama."
+    />
+    <meta name="theme-color" content="#0b1019" />
+    <meta
+      property="og:title"
+      content="Yosua Vincencius | Web Developer & Designer"
+    />
+    <meta
+      property="og:description"
+      content="Portofolio website dan game karya Yosua Vincencius."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- LOGO / FAVICON -->
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICON (khusus logo brand: GitHub, WhatsApp, HTML, CSS, JS, PHP) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Lewati ke konten utama</a>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="site-header" id="siteHeader">
+      <nav class="nav wrap" aria-label="Navigasi utama">
+        <a
+          class="brand"
+          href="#home"
+          aria-label="Yosua Vincencius, kembali ke atas"
+        >
+          <img src="assets/logo.jpg" alt="" width="40" height="40" />
+          <span>Yosua Vincencius</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#certifications">Sertifikasi</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+
+        <a class="btn btn--small nav-cta" href="#contact">Hubungi saya</a>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ================= HOME ================= -->
+      <section class="hero" id="home">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="status" data-in style="--d: 0ms">
+              <span class="status__dot" aria-hidden="true"></span>
+              Student / Freelancer
+            </p>
+
+            <h1 class="hero__name" aria-label="Yosua Vincencius">
+              <span class="hero__line" data-in style="--d: 90ms">Yosua</span>
+              <span class="hero__line" data-in style="--d: 190ms"
+                >Vincencius</span
+              >
+            </h1>
+
+            <p class="hero__role" data-in style="--d: 330ms">
+              Web Developer &amp; Designer
+            </p>
+
+            <p class="hero__lead" data-in style="--d: 400ms">
+              Saya membuat website dan game sebagai bagian dari project dan
+              pengembangan kemampuan saya di bidang teknologi.
+            </p>
+
+            <div class="hero__actions" data-in style="--d: 470ms">
+              <a class="btn btn--primary" href="#projects">Lihat project</a>
+              <a class="btn btn--ghost" href="#contact">Hubungi saya</a>
+            </div>
+
+            <!-- SOSIAL MEDIA
+                 Mau tambah Instagram / LinkedIn? Salin satu <li> di bawah,
+                 ganti href dan ikonnya (fab fa-instagram / fab fa-linkedin). -->
+            <ul class="social" data-in style="--d: 540ms">
+              <li>
+                <a
+                  href="https://github.com/vincenciusy-lang"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub Yosua"
+                >
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6285282459579"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="WhatsApp Yosua"
+                >
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:vincenciusy@gmail.com"
+                  aria-label="Kirim email ke Yosua"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="18"
+                    height="18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="hero__photo glow-frame" data-in style="--d: 250ms">
+            <span class="glow-frame__halo" aria-hidden="true"></span>
+            <img
+              src="assets/hipus.jpg"
+              alt="Foto Yosua Vincencius"
+              width="900"
+              height="1350"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="block" id="about" aria-labelledby="aboutTitle">
+        <div class="wrap split">
+          <h2 class="split__title" id="aboutTitle">Tentang saya</h2>
+
+          <div class="split__body">
+            <p class="lead">
+              Perkenalkan, nama saya Yosua Vincencius. Saya tertarik pada dunia
+              teknologi, programming, dan desain website.
+            </p>
+            <p class="body-text">
+              Saya senang membuat website yang sederhana, modern, cepat, dan
+              mudah digunakan.
+            </p>
+
+            <dl class="facts">
+              <div>
+                <dt>Nama</dt>
+                <dd>Yosua Vincencius</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:vincenciusy@gmail.com"
+                    >vincenciusy@gmail.com</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Lokasi</dt>
+                <dd>Parungkuda, Perum Bojong Kokosan</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Student / Freelancer</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section
+        class="block block--tint"
+        id="skills"
+        aria-labelledby="skillsTitle"
+      >
+        <div class="wrap split">
+          <h2 class="split__title" id="skillsTitle">Keahlian</h2>
+
+          <ul class="skills split__body">
+            <li class="skill">
+              <i class="fab fa-html5 skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>HTML</h3>
+                <p>Membuat struktur website yang semantik dan terstruktur.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 100%"></span
+                ></span>
+                <span class="skill__num">100%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-css3-alt skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>CSS</h3>
+                <p>Membuat desain website yang modern dan responsif.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 90%"></span
+                ></span>
+                <span class="skill__num">90%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-js skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>JavaScript</h3>
+                <p>Membuat website menjadi interaktif dan dinamis.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 90%"></span
+                ></span>
+                <span class="skill__num">90%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-php skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>PHP</h3>
+                <p>Membuat sistem website menggunakan backend.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 95%"></span
+                ></span>
+                <span class="skill__num">95%</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="block" id="projects" aria-labelledby="projectsTitle">
+        <div class="wrap">
+          <header class="block__head">
+            <h2 id="projectsTitle">Project saya</h2>
+            <p>Klik gambar untuk membuka project secara online.</p>
+          </header>
+
+          <!-- PROJECT 1 -->
+          <article class="project">
+            <a
+              class="project__shot"
+              href="https://vincenciusy-lang.github.io/toko-book/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Buka project CBI Bookmart"
+            >
+              <div class="frame">
+                <div class="frame__bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>vincenciusy-lang.github.io/toko-book</span>
+                </div>
+                <img
+                  src="assets/book.jpg"
+                  alt="Tampilan dashboard admin CBI Bookmart: laporan pemasukan"
+                  width="1357"
+                  height="634"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+
+            <div class="project__info">
+              <p class="project__type">Website</p>
+              <h3>CBI Bookmart</h3>
+              <p>
+                Website toko buku yang menjual berbagai jenis buku: komik,
+                novel, dan buku coding. Tampilannya modern dan responsif,
+                dilengkapi dashboard admin untuk mengelola kategori, data buku,
+                pesanan, dan laporan pemasukan.
+              </p>
+              <a
+                class="link"
+                href="https://vincenciusy-lang.github.io/toko-book/"
+                target="_blank"
+                rel="noopener"
+              >
+                Buka project
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project project--flip">
+            <a
+              class="project__shot"
+              href="https://vincenciusy-lang.github.io/christmas-adventure/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Mainkan game Christmas Adventure"
+            >
+              <div class="frame">
+                <div class="frame__bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>vincenciusy-lang.github.io/christmas-adventure</span>
+                </div>
+                <img
+                  src="assets/game.jpg"
+                  alt="Tampilan game Christmas Adventure: Santa melawan bos robot di dunia bersalju"
+                  width="1279"
+                  height="720"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+
+            <div class="project__info">
+              <p class="project__type">Game</p>
+              <h3>Christmas Adventure</h3>
+              <p>
+                Game petualangan bertema Natal. Tujuan permainannya adalah
+                mengambil kado besar, dengan lebih dulu melawan bos robot dan
+                anak buahnya.
+              </p>
+              <a
+                class="link"
+                href="https://vincenciusy-lang.github.io/christmas-adventure/"
+                target="_blank"
+                rel="noopener"
+              >
+                Mainkan game
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+
+      <!-- ================= PRODUK DIGITAL =================
+           Cara menambah produk: salin satu <article class="product"> di bawah,
+           ganti nama, deskripsi, harga, dan nama file gambar (taruh di folder assets/). -->
+      <section class="block block--tint" id="produk" aria-labelledby="produkTitle">
+        <div class="wrap">
+          <header class="block__head">
+            <h2 id="produkTitle">Produk digital</h2>
+            <p>Source code, web hosting, jasa marketplace, template, dan e-book. Harga adalah contoh, pesan langsung lewat WhatsApp.</p>
+          </header>
+          <div class="products">
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/kasir-pos.jpg" alt="Tampilan produk Source Code Aplikasi Kasir (POS)" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Terbaru</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Source Code</p>
+                <h3>Source Code Aplikasi Kasir (POS)</h3>
+                <p class="product__desc">Aplikasi kasir berbasis web untuk toko dan UMKM: transaksi, stok, dan laporan penjualan.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Dashboard ringkasan penjualan harian</li><li>Transaksi kasir dengan keranjang &amp; hitung kembalian</li><li>Manajemen produk, kategori, dan stok</li><li>Peringatan stok menipis</li><li>Laporan penjualan per hari/bulan</li><li>Login multi pengguna (admin &amp; kasir)</li></ul>
+                  <dl><div><dt>Bahasa</dt><dd>PHP Native 8.x</dd></div><div><dt>Database</dt><dd>MySQL / MariaDB</dd></div><div><dt>Tampilan</dt><dd>HTML, CSS, JavaScript (responsif)</dd></div><div><dt>Format file</dt><dd>ZIP (source code + file .sql)</dd></div></dl>
+                  
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 199.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Source%20Code%20Aplikasi%20Kasir%20%28POS%29.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/sistem-informasi-sekolah.jpg" alt="Tampilan produk Source Code Sistem Informasi Sekolah" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Populer</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Source Code</p>
+                <h3>Source Code Sistem Informasi Sekolah</h3>
+                <p class="product__desc">Sistem informasi akademik: data siswa, guru, kelas, jadwal, nilai, dan absensi.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Data siswa, guru, dan kelas</li><li>Jadwal pelajaran</li><li>Input &amp; rekap nilai</li><li>Absensi harian</li><li>Hak akses admin, guru, dan siswa</li><li>Cetak laporan</li></ul>
+                  <dl><div><dt>Bahasa</dt><dd>PHP Native 8.x</dd></div><div><dt>Database</dt><dd>MySQL / MariaDB</dd></div><div><dt>Tampilan</dt><dd>HTML, CSS, JavaScript (responsif)</dd></div><div><dt>Format file</dt><dd>ZIP (source code + file .sql)</dd></div></dl>
+                  
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 249.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Source%20Code%20Sistem%20Informasi%20Sekolah.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/web-hosting.jpg" alt="Tampilan produk Paket Web Hosting" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Hosting</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Web Hosting</p>
+                <h3>Paket Web Hosting</h3>
+                <p class="product__desc">Hosting cepat untuk website sekolah, toko online, dan company profile. Tersedia 3 paket.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Penyimpanan SSD</li><li>Panel cPanel yang mudah dipakai</li><li>SSL gratis untuk keamanan website</li><li>Bantuan upload &amp; setup website</li><li>Backup berkala</li><li>Support via WhatsApp</li></ul>
+                  <dl><div><dt>Panel</dt><dd>cPanel</dd></div><div><dt>Mendukung</dt><dd>PHP, MySQL, WordPress, website statis</dd></div><div><dt>Domain</dt><dd>.com, .id, .my.id (opsional)</dd></div><div><dt>Pembayaran</dt><dd>Bulanan / tahunan</dd></div></dl>
+                  <div class="plans-mini"><div class="plan-mini"><b>Starter</b><span>Rp 15.000/bulan</span><small>Website pribadi &amp; belajar</small><a href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20paket%20hosting%20Starter.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pilih</a></div><div class="plan-mini"><b>Business</b><span>Rp 35.000/bulan</span><small>UMKM &amp; company profile</small><a href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20paket%20hosting%20Business.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pilih</a></div><div class="plan-mini"><b>Premium</b><span>Rp 65.000/bulan</span><small>Toko online &amp; sistem besar</small><a href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20paket%20hosting%20Premium.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pilih</a></div></div>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Mulai Rp 15.000/bln</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Paket%20Web%20Hosting.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/setup-toko-marketplace.jpg" alt="Tampilan produk Jasa Setup Toko Marketplace" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Jasa</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Marketplace</p>
+                <h3>Jasa Setup Toko Marketplace</h3>
+                <p class="product__desc">Bantu buka dan rapikan toko di Shopee &amp; Ralali: foto, judul, deskripsi, dan katalog produk.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Pembuatan &amp; penataan profil toko</li><li>Upload hingga 10 produk pertama</li><li>Judul &amp; deskripsi produk ramah pencarian</li><li>Penataan foto &amp; banner toko</li><li>Panduan mengelola pesanan</li></ul>
+                  <dl><div><dt>Platform</dt><dd>Shopee, Ralali</dd></div><div><dt>Waktu pengerjaan</dt><dd>2-3 hari kerja (tergantung jumlah produk)</dd></div><div><dt>Yang perlu disiapkan</dt><dd>Foto produk, nama toko, daftar harga</dd></div></dl>
+                  
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 175.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Jasa%20Setup%20Toko%20Marketplace.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/template-company-profile.jpg" alt="Tampilan produk Template Website Company Profile" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Template</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Template Website</p>
+                <h3>Template Website Company Profile</h3>
+                <p class="product__desc">Template company profile modern, ringan, dan responsif, tinggal ganti teks dan gambar.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Halaman Beranda, Layanan, Tentang, dan Kontak</li><li>Desain responsif untuk HP &amp; laptop</li><li>Tombol WhatsApp &amp; formulir kontak</li><li>Kode rapi dan mudah diedit</li><li>Tanpa database, langsung jalan</li></ul>
+                  <dl><div><dt>Teknologi</dt><dd>HTML, CSS, JavaScript</dd></div><div><dt>Database</dt><dd>Tidak diperlukan</dd></div><div><dt>Format file</dt><dd>ZIP</dd></div></dl>
+                  
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 99.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Template%20Website%20Company%20Profile.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="assets/ebook-php-mysql.jpg" alt="Tampilan produk E-Book Belajar PHP &amp; MySQL dari Nol" width="960" height="600" loading="lazy" />
+                <span class="product__badge">E-Book</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">E-Book</p>
+                <h3>E-Book Belajar PHP &amp; MySQL dari Nol</h3>
+                <p class="product__desc">Panduan PDF untuk pemula: dari dasar PHP sampai membuat aplikasi CRUD dengan MySQL.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Dasar PHP: variabel, kondisi, perulangan, fungsi</li><li>Mengenal database MySQL</li><li>CRUD lengkap dengan contoh kode</li><li>Latihan di setiap bab</li><li>File contoh kode bisa diunduh</li></ul>
+                  <dl><div><dt>Format</dt><dd>PDF</dd></div><div><dt>Bahasa</dt><dd>Indonesia</dd></div><div><dt>Level</dt><dd>Pemula</dd></div></dl>
+                  
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 49.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20E-Book%20Belajar%20PHP%20%26%20MySQL%20dari%20Nol.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="foto-produk/perpus-online.jpg" alt="Tampilan produk Source Code Aplikasi Perpustakaan (PerpusOnline)" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Baru</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Source Code</p>
+                <h3>Source Code Aplikasi Perpustakaan (PerpusOnline)</h3>
+                <p class="product__desc">Aplikasi perpustakaan berbasis web untuk mengelola koleksi buku, anggota, dan peminjaman.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Halaman login dengan 3 hak akses: admin, petugas, anggota</li><li>Kelola koleksi buku fisik &amp; e-book</li><li>Manajemen data anggota &amp; kartu anggota</li><li>Pencatatan peminjaman buku</li><li>Tampilan modern dan responsif</li></ul>
+                  <dl><div><dt>Bahasa</dt><dd>PHP Native 8.x</dd></div><div><dt>Database</dt><dd>MySQL / MariaDB</dd></div><div><dt>Format file</dt><dd>ZIP (source code + file .sql)</dd></div></dl>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 199.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Source%20Code%20Aplikasi%20Perpustakaan%20%28PerpusOnline%29.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="foto-produk/abadi-bookstore.jpg" alt="Tampilan produk Source Code Website Toko Buku (Abadi Bookstore)" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Toko Online</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Source Code</p>
+                <h3>Source Code Website Toko Buku (Abadi Bookstore)</h3>
+                <p class="product__desc">Website toko buku online dengan katalog komik, novel, dan buku teknologi lengkap dengan tombol beli.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Katalog buku berisi cover, judul, penulis, kategori, dan harga</li><li>Tombol Beli Buku di setiap produk</li><li>Halaman Login &amp; Register pelanggan</li><li>Tampilan kartu yang rapi dan modern</li></ul>
+                  <dl><div><dt>Bahasa</dt><dd>PHP Native 8.x</dd></div><div><dt>Database</dt><dd>MySQL / MariaDB</dd></div><div><dt>Format file</dt><dd>ZIP (source code + file .sql)</dd></div></dl>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 179.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Source%20Code%20Website%20Toko%20Buku%20%28Abadi%20Bookstore%29.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="foto-produk/aplikasi-android-sekolah.jpg" alt="Tampilan produk Aplikasi Android Sekolah (SMK Informatika CBI)" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Android</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Aplikasi Mobile</p>
+                <h3>Aplikasi Android Sekolah (SMK Informatika CBI)</h3>
+                <p class="product__desc">Aplikasi Android informasi sekolah dengan menu lengkap yang mudah diakses siswa dan orang tua.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Menu Profil, Guru, PPDB, Jadwal, Mata Pelajaran, dan Lab</li><li>Menu Prestasi, Kuis, dan Galeri</li><li>Video profil sekolah di halaman utama</li><li>Tampilan sederhana dan mudah dipakai</li></ul>
+                  <dl><div><dt>Platform</dt><dd>Android</dd></div><div><dt>Format file</dt><dd>Source code project + APK</dd></div></dl>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 299.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Aplikasi%20Android%20Sekolah%20%28SMK%20Informatika%20CBI%29.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="foto-produk/desain-ui-keuangan.jpg" alt="Tampilan produk Desain UI Aplikasi Pencatat Keuangan" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Desain</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Desain UI</p>
+                <h3>Desain UI Aplikasi Pencatat Keuangan</h3>
+                <p class="product__desc">Desain tampilan aplikasi pencatat pemasukan dan pengeluaran dengan kalender dan analitik bulanan.</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Layar Analytics: total pemasukan dan grafik per kategori</li><li>Kalender bulanan penanda hari transaksi</li><li>Rincian transaksi per hari</li><li>Siap dikembangkan menjadi aplikasi</li></ul>
+                  <dl><div><dt>Format file</dt><dd>Desain UI (gambar)</dd></div><div><dt>Revisi</dt><dd>Sesuai kesepakatan</dd></div></dl>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 149.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Desain%20UI%20Aplikasi%20Pencatat%20Keuangan.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+            <article class="product">
+              <figure class="product__shot">
+                <img src="foto-produk/desain-ui-mobile.jpg" alt="Tampilan produk Paket Desain UI Aplikasi Mobile" width="960" height="600" loading="lazy" />
+                <span class="product__badge">Desain</span>
+              </figure>
+              <div class="product__body">
+                <p class="project__type">Desain UI</p>
+                <h3>Paket Desain UI Aplikasi Mobile</h3>
+                <p class="product__desc">Kumpulan desain layar aplikasi mobile: cuaca, toko online, dan halaman pembuka (onboarding).</p>
+                <details class="product__more">
+                  <summary>Fitur &amp; spesifikasi</summary>
+                  <ul><li>Layar prakiraan cuaca</li><li>Layar toko online: kategori, rekomendasi produk, dan menu bawah</li><li>Layar onboarding dengan tombol Get Started</li><li>Bisa disesuaikan warna dan konten sesuai kebutuhan</li></ul>
+                  <dl><div><dt>Format file</dt><dd>Desain UI (gambar)</dd></div><div><dt>Revisi</dt><dd>Sesuai kesepakatan</dd></div></dl>
+                </details>
+                <div class="product__foot">
+                  <span class="product__price">Rp 129.000</span>
+                  <a class="btn btn--primary btn--small-solid" href="https://wa.me/6285282459579?text=Halo%20Yosua%2C%20saya%20tertarik%20dengan%20produk%20Paket%20Desain%20UI%20Aplikasi%20Mobile.%20Bisa%20minta%20info%20lebih%20lanjut%3F" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CERTIFICATIONS ================= -->
+      <!-- Cara menambah sertifikat: salin satu <article class="cert"> lalu
+           ganti judul, penerbit, tahun, dan gambar (taruh file di folder assets/).
+           Jika belum ada gambar, hapus tag <img> dan biarkan ikon placeholder. -->
+      <section
+        class="block block--tint"
+        id="certifications"
+        aria-labelledby="certTitle"
+      >
+        <div class="wrap">
+          <header class="block__head">
+            <h2 id="certTitle">Sertifikasi</h2>
+            <p>Pencapaian dan pengalaman saya.</p>
+          </header>
+
+          <div class="certs">
+            <article class="cert">
+              <div class="cert__frame glow-frame">
+                <span class="glow-frame__halo" aria-hidden="true"></span>
+                <div class="cert__shot">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                  <img
+                    src="assets/fikasi.jpg"
+                    alt="Sertifikat SIDANG PKL"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <h3>Sertifikat Sidang PKL</h3>
+              <p>SMK Informatika CBI &middot; 2026</p>
+            </article>
+
+            <article class="cert">
+              <div class="cert__frame glow-frame">
+                <span class="glow-frame__halo" aria-hidden="true"></span>
+                <div class="cert__shot">
+                  <i class="fa-solid fa-medal" aria-hidden="true"></i>
+                  <img
+                    src="assets/serti.jpg"
+                    alt="CERTIFICATE OF ACHIEVEMENT"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <h3>Certificate of Achievement</h3>
+              <p>TOEIC Prediction &middot; 2024</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="block" id="contact" aria-labelledby="contactTitle">
+        <div class="wrap contact">
+          <div class="contact__intro">
+            <h2 id="contactTitle">Punya project atau ingin berdiskusi?</h2>
+            <p class="body-text">
+              Silakan hubungi saya lewat salah satu cara di bawah ini, atau
+              tulis pesan lewat formulir.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Email</span>
+                <a href="mailto:vincenciusy@gmail.com">vincenciusy@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact__label">WhatsApp</span>
+                <a
+                  href="https://wa.me/6285282459579"
+                  target="_blank"
+                  rel="noopener"
+                  >+62 852-8245-9579</a
+                >
+              </li>
+              <li>
+                <span class="contact__label">Lokasi</span>
+                <span>Parungkuda, Perum Bojong Kokosan</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Formulir ini membuka WhatsApp dengan pesan yang sudah terisi -->
+          <form class="form" id="contactForm">
+            <div class="field">
+              <label for="fName">Nama</label>
+              <input
+                id="fName"
+                name="nama"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="fEmail">Email <small>(opsional)</small></label>
+              <input
+                id="fEmail"
+                name="email"
+                type="email"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="field">
+              <label for="fMsg">Pesan</label>
+              <textarea id="fMsg" name="pesan" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">
+              Kirim lewat WhatsApp
+            </button>
+            <p
+              class="form__hint"
+              id="formHint"
+              role="status"
+              aria-live="polite"
+            >
+              Pesan akan terbuka di WhatsApp, tinggal ditekan kirim.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="wrap site-footer__row">
+        <p>© 2026 Yosua Vincencius. All rights reserved.</p>
+        <a href="#home" class="to-top">
+          Kembali ke atas
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
